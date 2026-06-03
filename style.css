@@ -1,0 +1,38 @@
+h1{
+  color: brown;
+  font-size: 16px;
+  font-family: Times New Roman;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 15;
+}
+h2{
+  color: black;
+  font-size: 13px;
+  font-family:Arial;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 20;
+}
+p{
+  color: brown;
+  font-size: 15px;
+  font-family: Times New Roman;
+  text-align: center;
+  font-weight: bold;
+}
+p1{
+  color: black;
+  font-size: 13px;
+  font-family: Arial;
+  text-align: center;
+}
+
+img {
+  width: 400px;
+  height: auto;
+}
+body{
+  background-color: lightblue;
+}
